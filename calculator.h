@@ -3,8 +3,9 @@
 
 class Calculator
 {
-    public:
-        int Add (int, int);
+	public:
+		int Add (double, double);
+		int Sub (double, double);
 };
 
 #endif//CALCULATOR_H
